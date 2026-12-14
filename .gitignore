@@ -1,0 +1,26 @@
+# Environment & secrets
+.env
+.env.*
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django static/db artifacts
+staticfiles/
+db.sqlite3
+
+# macOS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Stray export directory / script
+mnt/
+run_server.sh
